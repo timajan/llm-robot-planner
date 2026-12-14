@@ -1,0 +1,23 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Keys and local settings
+.env
+.env.*
+
+# Working materials of the explanatory note (kept locally)
+NOTES.md
+AUDIT.md
+pz/
+pz_backup_*/
+submission/
+tools/build_docx.ps1
+tools/build_html.py
+
+# Office / OS
+~$*
+Thumbs.db
+desktop.ini

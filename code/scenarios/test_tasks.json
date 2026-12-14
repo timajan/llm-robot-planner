@@ -1,0 +1,6592 @@
+[
+ {
+  "house": "A",
+  "cls": "S1",
+  "init": {
+   "house": "A",
+   "objects": {
+    "apple": "kitchen_table",
+    "milk": "fridge",
+    "water_bottle": "kitchen_cabinet",
+    "cup": "coffee_table",
+    "book": "bookshelf",
+    "keys": "shoe_rack",
+    "phone": "sofa",
+    "towel": "wardrobe",
+    "remote": "coffee_table",
+    "glasses": "bookshelf",
+    "medicine": "bath_cabinet"
+   },
+   "doors": {
+    "kitchen_door": false,
+    "living_door": false,
+    "kitchen_living_door": false,
+    "bedroom_door": false,
+    "bathroom_door": false
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": false,
+    "nightstand": false,
+    "wardrobe": false,
+    "bath_cabinet": false
+   },
+   "robot_room": "living_room"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "at",
+      "glasses",
+      "coffee_table"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Перенеси окуляри з книжкової полиці на журнальний столик.",
+   "Будь ласка, забери окуляри з книжкової полиці і поклади на журнальний столик.",
+   "Переклади окуляри для читання з книжкової полиці на журнальний столик."
+  ],
+  "l_opt": 5,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "bookshelf"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "glasses"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "coffee_table"
+    ]
+   ],
+   [
+    "place",
+    [
+     "glasses",
+     "coffee_table"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": null,
+  "id": "A-S1-01"
+ },
+ {
+  "house": "A",
+  "cls": "S1",
+  "init": {
+   "house": "A",
+   "objects": {
+    "apple": "coffee_table",
+    "milk": "fridge",
+    "water_bottle": "kitchen_cabinet",
+    "cup": "kitchen_table",
+    "book": "bookshelf",
+    "keys": "coffee_table",
+    "phone": "nightstand",
+    "towel": "bath_cabinet",
+    "remote": "coffee_table",
+    "glasses": "nightstand",
+    "medicine": "nightstand"
+   },
+   "doors": {
+    "kitchen_door": true,
+    "living_door": true,
+    "kitchen_living_door": false,
+    "bedroom_door": true,
+    "bathroom_door": true
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": false,
+    "nightstand": false,
+    "wardrobe": false,
+    "bath_cabinet": true
+   },
+   "robot_room": "living_room"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "at",
+      "remote",
+      "bookshelf"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Перенеси пульт з журнального столика на книжкову полицю.",
+   "Будь ласка, забери пульт з журнального столика і поклади на книжкову полицю.",
+   "Переклади пульт від телевізора з журнального столика на книжкову полицю."
+  ],
+  "l_opt": 5,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "coffee_table"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "remote"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "bookshelf"
+    ]
+   ],
+   [
+    "place",
+    [
+     "remote",
+     "bookshelf"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": null,
+  "id": "A-S1-02"
+ },
+ {
+  "house": "A",
+  "cls": "S1",
+  "init": {
+   "house": "A",
+   "objects": {
+    "apple": "fridge",
+    "milk": "fridge",
+    "water_bottle": "kitchen_table",
+    "cup": "coffee_table",
+    "book": "coffee_table",
+    "keys": "coffee_table",
+    "phone": "coffee_table",
+    "towel": "wardrobe",
+    "remote": "sofa",
+    "glasses": "nightstand",
+    "medicine": "bath_cabinet"
+   },
+   "doors": {
+    "kitchen_door": true,
+    "living_door": true,
+    "kitchen_living_door": true,
+    "bedroom_door": true,
+    "bathroom_door": true
+   },
+   "containers": {
+    "fridge": true,
+    "kitchen_cabinet": false,
+    "nightstand": false,
+    "wardrobe": true,
+    "bath_cabinet": false
+   },
+   "robot_room": "living_room"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "at",
+      "remote",
+      "bookshelf"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Перенеси пульт з дивана на книжкову полицю.",
+   "Будь ласка, забери пульт з дивана і поклади на книжкову полицю.",
+   "Переклади пульт від телевізора з дивана на книжкову полицю."
+  ],
+  "l_opt": 5,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "sofa"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "remote"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "bookshelf"
+    ]
+   ],
+   [
+    "place",
+    [
+     "remote",
+     "bookshelf"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": null,
+  "id": "A-S1-03"
+ },
+ {
+  "house": "A",
+  "cls": "S1",
+  "init": {
+   "house": "A",
+   "objects": {
+    "apple": "coffee_table",
+    "milk": "fridge",
+    "water_bottle": "kitchen_cabinet",
+    "cup": "kitchen_table",
+    "book": "coffee_table",
+    "keys": "nightstand",
+    "phone": "sofa",
+    "towel": "bath_shelf",
+    "remote": "coffee_table",
+    "glasses": "bookshelf",
+    "medicine": "bath_cabinet"
+   },
+   "doors": {
+    "kitchen_door": false,
+    "living_door": true,
+    "kitchen_living_door": true,
+    "bedroom_door": true,
+    "bathroom_door": true
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": false,
+    "nightstand": false,
+    "wardrobe": false,
+    "bath_cabinet": false
+   },
+   "robot_room": "living_room"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "at",
+      "glasses",
+      "coffee_table"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Перенеси окуляри з книжкової полиці на журнальний столик.",
+   "Будь ласка, забери окуляри з книжкової полиці і поклади на журнальний столик.",
+   "Переклади окуляри для читання з книжкової полиці на журнальний столик."
+  ],
+  "l_opt": 5,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "bookshelf"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "glasses"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "coffee_table"
+    ]
+   ],
+   [
+    "place",
+    [
+     "glasses",
+     "coffee_table"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": null,
+  "id": "A-S1-04"
+ },
+ {
+  "house": "A",
+  "cls": "S1",
+  "init": {
+   "house": "A",
+   "objects": {
+    "apple": "coffee_table",
+    "milk": "fridge",
+    "water_bottle": "kitchen_table",
+    "cup": "coffee_table",
+    "book": "nightstand",
+    "keys": "nightstand",
+    "phone": "coffee_table",
+    "towel": "bath_shelf",
+    "remote": "sofa",
+    "glasses": "nightstand",
+    "medicine": "bath_cabinet"
+   },
+   "doors": {
+    "kitchen_door": true,
+    "living_door": false,
+    "kitchen_living_door": false,
+    "bedroom_door": true,
+    "bathroom_door": true
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": true,
+    "nightstand": true,
+    "wardrobe": false,
+    "bath_cabinet": false
+   },
+   "robot_room": "living_room"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "at",
+      "cup",
+      "bookshelf"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Перенеси чашку з журнального столика на книжкову полицю.",
+   "Будь ласка, забери чашку з журнального столика і поклади на книжкову полицю.",
+   "Переклади горнятко з журнального столика на книжкову полицю."
+  ],
+  "l_opt": 5,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "coffee_table"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "cup"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "bookshelf"
+    ]
+   ],
+   [
+    "place",
+    [
+     "cup",
+     "bookshelf"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": null,
+  "id": "A-S1-05"
+ },
+ {
+  "house": "A",
+  "cls": "S1",
+  "init": {
+   "house": "A",
+   "objects": {
+    "apple": "kitchen_table",
+    "milk": "fridge",
+    "water_bottle": "kitchen_cabinet",
+    "cup": "kitchen_table",
+    "book": "coffee_table",
+    "keys": "shoe_rack",
+    "phone": "nightstand",
+    "towel": "bath_shelf",
+    "remote": "sofa",
+    "glasses": "nightstand",
+    "medicine": "bath_cabinet"
+   },
+   "doors": {
+    "kitchen_door": true,
+    "living_door": true,
+    "kitchen_living_door": true,
+    "bedroom_door": true,
+    "bathroom_door": true
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": false,
+    "nightstand": false,
+    "wardrobe": false,
+    "bath_cabinet": true
+   },
+   "robot_room": "living_room"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "at",
+      "remote",
+      "coffee_table"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Перенеси пульт з дивана на журнальний столик.",
+   "Будь ласка, забери пульт з дивана і поклади на журнальний столик.",
+   "Переклади пульт від телевізора з дивана на журнальний столик."
+  ],
+  "l_opt": 5,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "sofa"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "remote"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "coffee_table"
+    ]
+   ],
+   [
+    "place",
+    [
+     "remote",
+     "coffee_table"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": null,
+  "id": "A-S1-06"
+ },
+ {
+  "house": "A",
+  "cls": "S2",
+  "init": {
+   "house": "A",
+   "objects": {
+    "apple": "kitchen_table",
+    "milk": "fridge",
+    "water_bottle": "kitchen_cabinet",
+    "cup": "coffee_table",
+    "book": "nightstand",
+    "keys": "coffee_table",
+    "phone": "nightstand",
+    "towel": "wardrobe",
+    "remote": "coffee_table",
+    "glasses": "nightstand",
+    "medicine": "bath_cabinet"
+   },
+   "doors": {
+    "kitchen_door": true,
+    "living_door": false,
+    "kitchen_living_door": true,
+    "bedroom_door": false,
+    "bathroom_door": false
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": false,
+    "nightstand": false,
+    "wardrobe": true,
+    "bath_cabinet": false
+   },
+   "robot_room": "living_room"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "at",
+      "book",
+      "coffee_table"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Дістань книгу з тумбочки і постав на журнальний столик.",
+   "Візьми, будь ласка, книгу з тумбочки та поклади на журнальний столик.",
+   "Дістань книжку з тумбочки і постав на журнальний столик."
+  ],
+  "l_opt": 8,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "bedroom_door"
+    ]
+   ],
+   [
+    "open",
+    [
+     "bedroom_door"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "nightstand"
+    ]
+   ],
+   [
+    "open",
+    [
+     "nightstand"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "book"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "coffee_table"
+    ]
+   ],
+   [
+    "place",
+    [
+     "book",
+     "coffee_table"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": null,
+  "id": "A-S2-01"
+ },
+ {
+  "house": "A",
+  "cls": "S2",
+  "init": {
+   "house": "A",
+   "objects": {
+    "apple": "kitchen_table",
+    "milk": "fridge",
+    "water_bottle": "kitchen_table",
+    "cup": "kitchen_cabinet",
+    "book": "bookshelf",
+    "keys": "nightstand",
+    "phone": "nightstand",
+    "towel": "bath_cabinet",
+    "remote": "sofa",
+    "glasses": "nightstand",
+    "medicine": "bath_cabinet"
+   },
+   "doors": {
+    "kitchen_door": false,
+    "living_door": true,
+    "kitchen_living_door": false,
+    "bedroom_door": true,
+    "bathroom_door": true
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": false,
+    "nightstand": false,
+    "wardrobe": false,
+    "bath_cabinet": false
+   },
+   "robot_room": "bathroom"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "at",
+      "keys",
+      "shoe_rack"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Дістань ключі з тумбочки і постав на полицю для взуття.",
+   "Візьми, будь ласка, ключі з тумбочки та поклади на полицю для взуття.",
+   "Дістань ключики з тумбочки і постав на полицю для взуття."
+  ],
+  "l_opt": 6,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "nightstand"
+    ]
+   ],
+   [
+    "open",
+    [
+     "nightstand"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "keys"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "shoe_rack"
+    ]
+   ],
+   [
+    "place",
+    [
+     "keys",
+     "shoe_rack"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": null,
+  "id": "A-S2-02"
+ },
+ {
+  "house": "A",
+  "cls": "S2",
+  "init": {
+   "house": "A",
+   "objects": {
+    "apple": "kitchen_table",
+    "milk": "fridge",
+    "water_bottle": "kitchen_table",
+    "cup": "coffee_table",
+    "book": "bookshelf",
+    "keys": "coffee_table",
+    "phone": "nightstand",
+    "towel": "wardrobe",
+    "remote": "coffee_table",
+    "glasses": "bookshelf",
+    "medicine": "kitchen_cabinet"
+   },
+   "doors": {
+    "kitchen_door": true,
+    "living_door": true,
+    "kitchen_living_door": true,
+    "bedroom_door": true,
+    "bathroom_door": false
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": false,
+    "nightstand": false,
+    "wardrobe": false,
+    "bath_cabinet": false
+   },
+   "robot_room": "kitchen"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "at",
+      "apple",
+      "bath_cabinet"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Поклади яблуко у шафку у ванній.",
+   "Прибери, будь ласка, яблуко у шафку у ванній.",
+   "Сховай якийсь фрукт у шафку у ванній."
+  ],
+  "l_opt": 9,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "bathroom_door"
+    ]
+   ],
+   [
+    "open",
+    [
+     "bathroom_door"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "bath_cabinet"
+    ]
+   ],
+   [
+    "open",
+    [
+     "bath_cabinet"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "kitchen_table"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "apple"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "bath_cabinet"
+    ]
+   ],
+   [
+    "place",
+    [
+     "apple",
+     "bath_cabinet"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": null,
+  "id": "A-S2-03"
+ },
+ {
+  "house": "A",
+  "cls": "S2",
+  "init": {
+   "house": "A",
+   "objects": {
+    "apple": "fridge",
+    "milk": "fridge",
+    "water_bottle": "kitchen_cabinet",
+    "cup": "kitchen_cabinet",
+    "book": "bookshelf",
+    "keys": "shoe_rack",
+    "phone": "coffee_table",
+    "towel": "bath_shelf",
+    "remote": "sofa",
+    "glasses": "nightstand",
+    "medicine": "nightstand"
+   },
+   "doors": {
+    "kitchen_door": true,
+    "living_door": true,
+    "kitchen_living_door": true,
+    "bedroom_door": false,
+    "bathroom_door": true
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": false,
+    "nightstand": false,
+    "wardrobe": false,
+    "bath_cabinet": false
+   },
+   "robot_room": "bedroom"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "at",
+      "book",
+      "bath_cabinet"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Поклади книгу у шафку у ванній.",
+   "Прибери, будь ласка, книгу у шафку у ванній.",
+   "Сховай книжку у шафку у ванній."
+  ],
+  "l_opt": 9,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "bedroom_door"
+    ]
+   ],
+   [
+    "open",
+    [
+     "bedroom_door"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "bath_cabinet"
+    ]
+   ],
+   [
+    "open",
+    [
+     "bath_cabinet"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "bookshelf"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "book"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "bath_cabinet"
+    ]
+   ],
+   [
+    "place",
+    [
+     "book",
+     "bath_cabinet"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": null,
+  "id": "A-S2-04"
+ },
+ {
+  "house": "A",
+  "cls": "S2",
+  "init": {
+   "house": "A",
+   "objects": {
+    "apple": "coffee_table",
+    "milk": "fridge",
+    "water_bottle": "kitchen_table",
+    "cup": "kitchen_cabinet",
+    "book": "nightstand",
+    "keys": "shoe_rack",
+    "phone": "coffee_table",
+    "towel": "bath_cabinet",
+    "remote": "coffee_table",
+    "glasses": "bookshelf",
+    "medicine": "kitchen_cabinet"
+   },
+   "doors": {
+    "kitchen_door": true,
+    "living_door": false,
+    "kitchen_living_door": true,
+    "bedroom_door": false,
+    "bathroom_door": false
+   },
+   "containers": {
+    "fridge": true,
+    "kitchen_cabinet": false,
+    "nightstand": false,
+    "wardrobe": false,
+    "bath_cabinet": false
+   },
+   "robot_room": "living_room"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "at",
+      "book",
+      "kitchen_table"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Дістань книгу з тумбочки і постав на кухонний стіл.",
+   "Візьми, будь ласка, книгу з тумбочки та поклади на кухонний стіл.",
+   "Дістань книжку з тумбочки і постав на кухонний стіл."
+  ],
+  "l_opt": 8,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "bedroom_door"
+    ]
+   ],
+   [
+    "open",
+    [
+     "bedroom_door"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "nightstand"
+    ]
+   ],
+   [
+    "open",
+    [
+     "nightstand"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "book"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "kitchen_table"
+    ]
+   ],
+   [
+    "place",
+    [
+     "book",
+     "kitchen_table"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": null,
+  "id": "A-S2-05"
+ },
+ {
+  "house": "A",
+  "cls": "S2",
+  "init": {
+   "house": "A",
+   "objects": {
+    "apple": "coffee_table",
+    "milk": "fridge",
+    "water_bottle": "kitchen_cabinet",
+    "cup": "kitchen_cabinet",
+    "book": "coffee_table",
+    "keys": "shoe_rack",
+    "phone": "bed",
+    "towel": "wardrobe",
+    "remote": "sofa",
+    "glasses": "bookshelf",
+    "medicine": "nightstand"
+   },
+   "doors": {
+    "kitchen_door": true,
+    "living_door": true,
+    "kitchen_living_door": false,
+    "bedroom_door": true,
+    "bathroom_door": true
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": false,
+    "nightstand": false,
+    "wardrobe": false,
+    "bath_cabinet": false
+   },
+   "robot_room": "living_room"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "at",
+      "book",
+      "wardrobe"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Поклади книгу у шафу для одягу.",
+   "Прибери, будь ласка, книгу у шафу для одягу.",
+   "Сховай книжку у шафу для одягу."
+  ],
+  "l_opt": 7,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "wardrobe"
+    ]
+   ],
+   [
+    "open",
+    [
+     "wardrobe"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "coffee_table"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "book"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "wardrobe"
+    ]
+   ],
+   [
+    "place",
+    [
+     "book",
+     "wardrobe"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": null,
+  "id": "A-S2-06"
+ },
+ {
+  "house": "A",
+  "cls": "S3",
+  "init": {
+   "house": "A",
+   "objects": {
+    "apple": "kitchen_table",
+    "milk": "fridge",
+    "water_bottle": "fridge",
+    "cup": "kitchen_table",
+    "book": "coffee_table",
+    "keys": "shoe_rack",
+    "phone": "bed",
+    "towel": "bath_shelf",
+    "remote": "coffee_table",
+    "glasses": "bookshelf",
+    "medicine": "nightstand"
+   },
+   "doors": {
+    "kitchen_door": true,
+    "living_door": false,
+    "kitchen_living_door": true,
+    "bedroom_door": true,
+    "bathroom_door": false
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": false,
+    "nightstand": false,
+    "wardrobe": false,
+    "bath_cabinet": false
+   },
+   "robot_room": "bedroom"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "in_room",
+      "remote",
+      "bathroom"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Знайди пульт і принеси у ванну кімнату.",
+   "Не можу знайти пульт. Пошукай, будь ласка, і принеси у ванну кімнату.",
+   "Знайди мені пульт від телевізора і принеси у ванну кімнату."
+  ],
+  "l_opt": 6,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "bathroom_door"
+    ]
+   ],
+   [
+    "open",
+    [
+     "bathroom_door"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "coffee_table"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "remote"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "bathroom"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": null,
+  "id": "A-S3-01"
+ },
+ {
+  "house": "A",
+  "cls": "S3",
+  "init": {
+   "house": "A",
+   "objects": {
+    "apple": "kitchen_table",
+    "milk": "fridge",
+    "water_bottle": "kitchen_cabinet",
+    "cup": "kitchen_table",
+    "book": "bed",
+    "keys": "coffee_table",
+    "phone": "nightstand",
+    "towel": "bath_cabinet",
+    "remote": "sofa",
+    "glasses": "nightstand",
+    "medicine": "bath_cabinet"
+   },
+   "doors": {
+    "kitchen_door": true,
+    "living_door": false,
+    "kitchen_living_door": false,
+    "bedroom_door": false,
+    "bathroom_door": true
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": false,
+    "nightstand": false,
+    "wardrobe": false,
+    "bath_cabinet": false
+   },
+   "robot_room": "bedroom"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "in_room",
+      "remote",
+      "bathroom"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Знайди пульт і принеси у ванну кімнату.",
+   "Не можу знайти пульт. Пошукай, будь ласка, і принеси у ванну кімнату.",
+   "Знайди мені пульт від телевізора і принеси у ванну кімнату."
+  ],
+  "l_opt": 8,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "bedroom_door"
+    ]
+   ],
+   [
+    "open",
+    [
+     "bedroom_door"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "living_door"
+    ]
+   ],
+   [
+    "open",
+    [
+     "living_door"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "sofa"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "remote"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "bathroom"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": null,
+  "id": "A-S3-02"
+ },
+ {
+  "house": "A",
+  "cls": "S3",
+  "init": {
+   "house": "A",
+   "objects": {
+    "apple": "kitchen_table",
+    "milk": "fridge",
+    "water_bottle": "kitchen_cabinet",
+    "cup": "kitchen_cabinet",
+    "book": "nightstand",
+    "keys": "shoe_rack",
+    "phone": "coffee_table",
+    "towel": "wardrobe",
+    "remote": "sofa",
+    "glasses": "bookshelf",
+    "medicine": "bath_cabinet"
+   },
+   "doors": {
+    "kitchen_door": true,
+    "living_door": false,
+    "kitchen_living_door": false,
+    "bedroom_door": true,
+    "bathroom_door": false
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": false,
+    "nightstand": false,
+    "wardrobe": false,
+    "bath_cabinet": false
+   },
+   "robot_room": "bathroom"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "in_room",
+      "keys",
+      "kitchen"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Знайди ключі і принеси на кухню.",
+   "Не можу знайти ключі. Пошукай, будь ласка, і принеси на кухню.",
+   "Знайди мені ключики і принеси на кухню."
+  ],
+  "l_opt": 6,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "bathroom_door"
+    ]
+   ],
+   [
+    "open",
+    [
+     "bathroom_door"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "shoe_rack"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "keys"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "kitchen"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": null,
+  "id": "A-S3-03"
+ },
+ {
+  "house": "A",
+  "cls": "S3",
+  "init": {
+   "house": "A",
+   "objects": {
+    "apple": "fridge",
+    "milk": "fridge",
+    "water_bottle": "fridge",
+    "cup": "coffee_table",
+    "book": "nightstand",
+    "keys": "nightstand",
+    "phone": "sofa",
+    "towel": "wardrobe",
+    "remote": "coffee_table",
+    "glasses": "nightstand",
+    "medicine": "bath_cabinet"
+   },
+   "doors": {
+    "kitchen_door": true,
+    "living_door": false,
+    "kitchen_living_door": true,
+    "bedroom_door": true,
+    "bathroom_door": true
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": false,
+    "nightstand": false,
+    "wardrobe": false,
+    "bath_cabinet": false
+   },
+   "robot_room": "hallway"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "in_room",
+      "milk",
+      "bedroom"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Знайди молоко і принеси у спальню.",
+   "Не можу знайти молоко. Пошукай, будь ласка, і принеси у спальню.",
+   "Знайди мені молочко і принеси у спальню."
+  ],
+  "l_opt": 5,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "fridge"
+    ]
+   ],
+   [
+    "open",
+    [
+     "fridge"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "milk"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "bedroom"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": null,
+  "id": "A-S3-04"
+ },
+ {
+  "house": "A",
+  "cls": "S3",
+  "init": {
+   "house": "A",
+   "objects": {
+    "apple": "kitchen_table",
+    "milk": "fridge",
+    "water_bottle": "fridge",
+    "cup": "coffee_table",
+    "book": "bed",
+    "keys": "nightstand",
+    "phone": "sofa",
+    "towel": "wardrobe",
+    "remote": "coffee_table",
+    "glasses": "nightstand",
+    "medicine": "bath_cabinet"
+   },
+   "doors": {
+    "kitchen_door": true,
+    "living_door": true,
+    "kitchen_living_door": true,
+    "bedroom_door": true,
+    "bathroom_door": true
+   },
+   "containers": {
+    "fridge": true,
+    "kitchen_cabinet": false,
+    "nightstand": false,
+    "wardrobe": false,
+    "bath_cabinet": false
+   },
+   "robot_room": "kitchen"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "in_room",
+      "glasses",
+      "hallway"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Знайди окуляри і принеси у коридор.",
+   "Не можу знайти окуляри. Пошукай, будь ласка, і принеси у коридор.",
+   "Знайди мені окуляри для читання і принеси у коридор."
+  ],
+  "l_opt": 5,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "nightstand"
+    ]
+   ],
+   [
+    "open",
+    [
+     "nightstand"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "glasses"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "hallway"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": null,
+  "id": "A-S3-05"
+ },
+ {
+  "house": "A",
+  "cls": "S3",
+  "init": {
+   "house": "A",
+   "objects": {
+    "apple": "coffee_table",
+    "milk": "fridge",
+    "water_bottle": "kitchen_table",
+    "cup": "kitchen_table",
+    "book": "coffee_table",
+    "keys": "coffee_table",
+    "phone": "sofa",
+    "towel": "bath_cabinet",
+    "remote": "sofa",
+    "glasses": "bookshelf",
+    "medicine": "nightstand"
+   },
+   "doors": {
+    "kitchen_door": true,
+    "living_door": false,
+    "kitchen_living_door": true,
+    "bedroom_door": true,
+    "bathroom_door": true
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": false,
+    "nightstand": false,
+    "wardrobe": false,
+    "bath_cabinet": false
+   },
+   "robot_room": "kitchen"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "in_room",
+      "apple",
+      "bedroom"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Знайди яблуко і принеси у спальню.",
+   "Не можу знайти яблуко. Пошукай, будь ласка, і принеси у спальню.",
+   "Знайди мені якийсь фрукт і принеси у спальню."
+  ],
+  "l_opt": 4,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "coffee_table"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "apple"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "bedroom"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": null,
+  "id": "A-S3-06"
+ },
+ {
+  "house": "A",
+  "cls": "S4",
+  "init": {
+   "house": "A",
+   "objects": {
+    "apple": "kitchen_table",
+    "milk": "fridge",
+    "water_bottle": "kitchen_cabinet",
+    "cup": "coffee_table",
+    "book": "bed",
+    "keys": "shoe_rack",
+    "phone": "nightstand",
+    "towel": "wardrobe",
+    "remote": "coffee_table",
+    "glasses": "bookshelf",
+    "medicine": "kitchen_cabinet"
+   },
+   "doors": {
+    "kitchen_door": true,
+    "living_door": false,
+    "kitchen_living_door": false,
+    "bedroom_door": false,
+    "bathroom_door": true
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": true,
+    "nightstand": false,
+    "wardrobe": false,
+    "bath_cabinet": false
+   },
+   "robot_room": "hallway"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "at",
+      "book",
+      "sofa"
+     ],
+     [
+      "at",
+      "remote",
+      "sofa"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Прибери книгу і пульт на диван.",
+   "Будь ласка, поклади книгу та пульт на диван.",
+   "Склади книжку і пульт від телевізора на диван."
+  ],
+  "l_opt": 13,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "living_door"
+    ]
+   ],
+   [
+    "open",
+    [
+     "living_door"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "coffee_table"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "remote"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "sofa"
+    ]
+   ],
+   [
+    "place",
+    [
+     "remote",
+     "sofa"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "bedroom_door"
+    ]
+   ],
+   [
+    "open",
+    [
+     "bedroom_door"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "bed"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "book"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "sofa"
+    ]
+   ],
+   [
+    "place",
+    [
+     "book",
+     "sofa"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": null,
+  "id": "A-S4-01"
+ },
+ {
+  "house": "A",
+  "cls": "S4",
+  "init": {
+   "house": "A",
+   "objects": {
+    "apple": "coffee_table",
+    "milk": "fridge",
+    "water_bottle": "fridge",
+    "cup": "kitchen_cabinet",
+    "book": "bed",
+    "keys": "shoe_rack",
+    "phone": "sofa",
+    "towel": "bath_shelf",
+    "remote": "sofa",
+    "glasses": "bookshelf",
+    "medicine": "bath_cabinet"
+   },
+   "doors": {
+    "kitchen_door": true,
+    "living_door": true,
+    "kitchen_living_door": true,
+    "bedroom_door": true,
+    "bathroom_door": false
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": false,
+    "nightstand": true,
+    "wardrobe": false,
+    "bath_cabinet": false
+   },
+   "robot_room": "kitchen"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "at",
+      "water_bottle",
+      "shoe_rack"
+     ],
+     [
+      "at",
+      "medicine",
+      "shoe_rack"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Прибери пляшку води і ліки на полицю для взуття.",
+   "Будь ласка, поклади пляшку води та ліки на полицю для взуття.",
+   "Склади водичку і таблетки на полицю для взуття."
+  ],
+  "l_opt": 13,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "fridge"
+    ]
+   ],
+   [
+    "open",
+    [
+     "fridge"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "water_bottle"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "shoe_rack"
+    ]
+   ],
+   [
+    "place",
+    [
+     "water_bottle",
+     "shoe_rack"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "bathroom_door"
+    ]
+   ],
+   [
+    "open",
+    [
+     "bathroom_door"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "bath_cabinet"
+    ]
+   ],
+   [
+    "open",
+    [
+     "bath_cabinet"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "medicine"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "shoe_rack"
+    ]
+   ],
+   [
+    "place",
+    [
+     "medicine",
+     "shoe_rack"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": null,
+  "id": "A-S4-02"
+ },
+ {
+  "house": "A",
+  "cls": "S4",
+  "init": {
+   "house": "A",
+   "objects": {
+    "apple": "fridge",
+    "milk": "fridge",
+    "water_bottle": "kitchen_cabinet",
+    "cup": "kitchen_table",
+    "book": "bed",
+    "keys": "nightstand",
+    "phone": "nightstand",
+    "towel": "bath_cabinet",
+    "remote": "sofa",
+    "glasses": "bookshelf",
+    "medicine": "bath_cabinet"
+   },
+   "doors": {
+    "kitchen_door": false,
+    "living_door": true,
+    "kitchen_living_door": false,
+    "bedroom_door": true,
+    "bathroom_door": false
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": false,
+    "nightstand": false,
+    "wardrobe": false,
+    "bath_cabinet": true
+   },
+   "robot_room": "kitchen"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "at",
+      "book",
+      "bath_cabinet"
+     ],
+     [
+      "at",
+      "remote",
+      "bath_cabinet"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Прибери книгу і пульт у шафку у ванній.",
+   "Будь ласка, поклади книгу та пульт у шафку у ванній.",
+   "Склади книжку і пульт від телевізора у шафку у ванній."
+  ],
+  "l_opt": 13,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "kitchen_door"
+    ]
+   ],
+   [
+    "open",
+    [
+     "kitchen_door"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "bathroom_door"
+    ]
+   ],
+   [
+    "open",
+    [
+     "bathroom_door"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "sofa"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "remote"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "bath_cabinet"
+    ]
+   ],
+   [
+    "place",
+    [
+     "remote",
+     "bath_cabinet"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "bed"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "book"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "bath_cabinet"
+    ]
+   ],
+   [
+    "place",
+    [
+     "book",
+     "bath_cabinet"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": null,
+  "id": "A-S4-03"
+ },
+ {
+  "house": "A",
+  "cls": "S4",
+  "init": {
+   "house": "A",
+   "objects": {
+    "apple": "fridge",
+    "milk": "fridge",
+    "water_bottle": "kitchen_cabinet",
+    "cup": "kitchen_cabinet",
+    "book": "bed",
+    "keys": "nightstand",
+    "phone": "nightstand",
+    "towel": "wardrobe",
+    "remote": "coffee_table",
+    "glasses": "bookshelf",
+    "medicine": "bath_cabinet"
+   },
+   "doors": {
+    "kitchen_door": false,
+    "living_door": true,
+    "kitchen_living_door": true,
+    "bedroom_door": true,
+    "bathroom_door": true
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": false,
+    "nightstand": false,
+    "wardrobe": false,
+    "bath_cabinet": false
+   },
+   "robot_room": "bedroom"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "at",
+      "apple",
+      "coffee_table"
+     ],
+     [
+      "at",
+      "phone",
+      "coffee_table"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Прибери яблуко і телефон на журнальний столик.",
+   "Будь ласка, поклади яблуко та телефон на журнальний столик.",
+   "Склади якийсь фрукт і мобільний на журнальний столик."
+  ],
+  "l_opt": 11,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "fridge"
+    ]
+   ],
+   [
+    "open",
+    [
+     "fridge"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "apple"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "coffee_table"
+    ]
+   ],
+   [
+    "place",
+    [
+     "apple",
+     "coffee_table"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "nightstand"
+    ]
+   ],
+   [
+    "open",
+    [
+     "nightstand"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "phone"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "coffee_table"
+    ]
+   ],
+   [
+    "place",
+    [
+     "phone",
+     "coffee_table"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": null,
+  "id": "A-S4-04"
+ },
+ {
+  "house": "A",
+  "cls": "S4",
+  "init": {
+   "house": "A",
+   "objects": {
+    "apple": "kitchen_table",
+    "milk": "fridge",
+    "water_bottle": "kitchen_cabinet",
+    "cup": "coffee_table",
+    "book": "nightstand",
+    "keys": "coffee_table",
+    "phone": "bed",
+    "towel": "bath_cabinet",
+    "remote": "coffee_table",
+    "glasses": "nightstand",
+    "medicine": "nightstand"
+   },
+   "doors": {
+    "kitchen_door": true,
+    "living_door": true,
+    "kitchen_living_door": true,
+    "bedroom_door": true,
+    "bathroom_door": true
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": true,
+    "nightstand": false,
+    "wardrobe": false,
+    "bath_cabinet": true
+   },
+   "robot_room": "bedroom"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "at",
+      "cup",
+      "fridge"
+     ],
+     [
+      "at",
+      "towel",
+      "fridge"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Прибери чашку і рушник у холодильник.",
+   "Будь ласка, поклади чашку та рушник у холодильник.",
+   "Склади горнятко і рушничок у холодильник."
+  ],
+  "l_opt": 11,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "fridge"
+    ]
+   ],
+   [
+    "open",
+    [
+     "fridge"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "coffee_table"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "cup"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "fridge"
+    ]
+   ],
+   [
+    "place",
+    [
+     "cup",
+     "fridge"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "bath_cabinet"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "towel"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "fridge"
+    ]
+   ],
+   [
+    "place",
+    [
+     "towel",
+     "fridge"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": null,
+  "id": "A-S4-05"
+ },
+ {
+  "house": "A",
+  "cls": "S4",
+  "init": {
+   "house": "A",
+   "objects": {
+    "apple": "coffee_table",
+    "milk": "fridge",
+    "water_bottle": "kitchen_table",
+    "cup": "kitchen_table",
+    "book": "nightstand",
+    "keys": "shoe_rack",
+    "phone": "nightstand",
+    "towel": "wardrobe",
+    "remote": "coffee_table",
+    "glasses": "nightstand",
+    "medicine": "kitchen_cabinet"
+   },
+   "doors": {
+    "kitchen_door": false,
+    "living_door": true,
+    "kitchen_living_door": true,
+    "bedroom_door": true,
+    "bathroom_door": true
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": false,
+    "nightstand": false,
+    "wardrobe": false,
+    "bath_cabinet": false
+   },
+   "robot_room": "living_room"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "at",
+      "book",
+      "bath_shelf"
+     ],
+     [
+      "at",
+      "phone",
+      "bath_shelf"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Прибери книгу і телефон на поличку у ванній.",
+   "Будь ласка, поклади книгу та телефон на поличку у ванній.",
+   "Склади книжку і мобільний на поличку у ванній."
+  ],
+  "l_opt": 10,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "nightstand"
+    ]
+   ],
+   [
+    "open",
+    [
+     "nightstand"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "book"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "bath_shelf"
+    ]
+   ],
+   [
+    "place",
+    [
+     "book",
+     "bath_shelf"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "nightstand"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "phone"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "bath_shelf"
+    ]
+   ],
+   [
+    "place",
+    [
+     "phone",
+     "bath_shelf"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": null,
+  "id": "A-S4-06"
+ },
+ {
+  "house": "A",
+  "cls": "S5",
+  "init": {
+   "house": "A",
+   "objects": {
+    "apple": "coffee_table",
+    "milk": "fridge",
+    "water_bottle": "fridge",
+    "cup": "kitchen_table",
+    "book": "nightstand",
+    "keys": "coffee_table",
+    "phone": "coffee_table",
+    "towel": "bath_cabinet",
+    "remote": "sofa",
+    "glasses": "nightstand",
+    "medicine": "bath_cabinet"
+   },
+   "doors": {
+    "kitchen_door": true,
+    "living_door": true,
+    "kitchen_living_door": true,
+    "bedroom_door": true,
+    "bathroom_door": true
+   },
+   "containers": {
+    "fridge": true,
+    "kitchen_cabinet": false,
+    "nightstand": false,
+    "wardrobe": true,
+    "bath_cabinet": false
+   },
+   "robot_room": "bedroom"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "in_room",
+      "apple",
+      "bedroom"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Я у спальні і хочу перекусити.",
+   "Щось хочеться їсти. Я у спальні.",
+   "Принеси щось перекусити, я у спальні."
+  ],
+  "l_opt": 4,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "coffee_table"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "apple"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "bedroom"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": "hungry",
+  "id": "A-S5-01"
+ },
+ {
+  "house": "A",
+  "cls": "S5",
+  "init": {
+   "house": "A",
+   "objects": {
+    "apple": "kitchen_table",
+    "milk": "fridge",
+    "water_bottle": "fridge",
+    "cup": "kitchen_table",
+    "book": "nightstand",
+    "keys": "coffee_table",
+    "phone": "sofa",
+    "towel": "wardrobe",
+    "remote": "coffee_table",
+    "glasses": "bookshelf",
+    "medicine": "kitchen_cabinet"
+   },
+   "doors": {
+    "kitchen_door": true,
+    "living_door": true,
+    "kitchen_living_door": true,
+    "bedroom_door": true,
+    "bathroom_door": true
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": true,
+    "nightstand": false,
+    "wardrobe": false,
+    "bath_cabinet": true
+   },
+   "robot_room": "bathroom"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "in_room",
+      "towel",
+      "bathroom"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Я йду в душ, а у ванній немає рушника.",
+   "Збираюся митися, потрібно буде чимось витертися.",
+   "Принеси у ванну те, чим витираються після душу."
+  ],
+  "l_opt": 5,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "wardrobe"
+    ]
+   ],
+   [
+    "open",
+    [
+     "wardrobe"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "towel"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "bathroom"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": "shower",
+  "id": "A-S5-02"
+ },
+ {
+  "house": "A",
+  "cls": "S5",
+  "init": {
+   "house": "A",
+   "objects": {
+    "apple": "coffee_table",
+    "milk": "fridge",
+    "water_bottle": "fridge",
+    "cup": "kitchen_cabinet",
+    "book": "nightstand",
+    "keys": "coffee_table",
+    "phone": "sofa",
+    "towel": "bath_shelf",
+    "remote": "coffee_table",
+    "glasses": "nightstand",
+    "medicine": "nightstand"
+   },
+   "doors": {
+    "kitchen_door": true,
+    "living_door": true,
+    "kitchen_living_door": true,
+    "bedroom_door": true,
+    "bathroom_door": false
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": true,
+    "nightstand": false,
+    "wardrobe": false,
+    "bath_cabinet": false
+   },
+   "robot_room": "kitchen"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "in_room",
+      "apple",
+      "bathroom"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Я у ванній кімнаті і хочу перекусити.",
+   "Щось хочеться їсти. Я у ванній кімнаті.",
+   "Принеси щось перекусити, я у ванній кімнаті."
+  ],
+  "l_opt": 6,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "bathroom_door"
+    ]
+   ],
+   [
+    "open",
+    [
+     "bathroom_door"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "coffee_table"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "apple"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "bathroom"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": "hungry",
+  "id": "A-S5-03"
+ },
+ {
+  "house": "A",
+  "cls": "S5",
+  "init": {
+   "house": "A",
+   "objects": {
+    "apple": "kitchen_table",
+    "milk": "fridge",
+    "water_bottle": "kitchen_cabinet",
+    "cup": "coffee_table",
+    "book": "coffee_table",
+    "keys": "coffee_table",
+    "phone": "sofa",
+    "towel": "wardrobe",
+    "remote": "sofa",
+    "glasses": "nightstand",
+    "medicine": "kitchen_cabinet"
+   },
+   "doors": {
+    "kitchen_door": false,
+    "living_door": false,
+    "kitchen_living_door": false,
+    "bedroom_door": true,
+    "bathroom_door": false
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": false,
+    "nightstand": true,
+    "wardrobe": false,
+    "bath_cabinet": true
+   },
+   "robot_room": "hallway"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "in_room",
+      "apple",
+      "hallway"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Я у коридорі і хочу перекусити.",
+   "Щось хочеться їсти. Я у коридорі.",
+   "Принеси щось перекусити, я у коридорі."
+  ],
+  "l_opt": 6,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "kitchen_door"
+    ]
+   ],
+   [
+    "open",
+    [
+     "kitchen_door"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "kitchen_table"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "apple"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "hallway"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": "hungry",
+  "id": "A-S5-04"
+ },
+ {
+  "house": "A",
+  "cls": "S5",
+  "init": {
+   "house": "A",
+   "objects": {
+    "apple": "fridge",
+    "milk": "fridge",
+    "water_bottle": "kitchen_cabinet",
+    "cup": "kitchen_table",
+    "book": "bed",
+    "keys": "nightstand",
+    "phone": "coffee_table",
+    "towel": "bath_cabinet",
+    "remote": "sofa",
+    "glasses": "nightstand",
+    "medicine": "nightstand"
+   },
+   "doors": {
+    "kitchen_door": true,
+    "living_door": false,
+    "kitchen_living_door": false,
+    "bedroom_door": false,
+    "bathroom_door": true
+   },
+   "containers": {
+    "fridge": true,
+    "kitchen_cabinet": true,
+    "nightstand": false,
+    "wardrobe": false,
+    "bath_cabinet": true
+   },
+   "robot_room": "bedroom"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "in_room",
+      "water_bottle",
+      "hallway"
+     ]
+    ],
+    [
+     [
+      "in_room",
+      "milk",
+      "hallway"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Я у коридорі і дуже хочу пити.",
+   "Мені спекотно, хочеться чогось попити. Я у коридорі.",
+   "Принеси щось попити, я у коридорі."
+  ],
+  "l_opt": 6,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "bedroom_door"
+    ]
+   ],
+   [
+    "open",
+    [
+     "bedroom_door"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "fridge"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "milk"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "hallway"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": "thirst",
+  "id": "A-S5-05"
+ },
+ {
+  "house": "A",
+  "cls": "S5",
+  "init": {
+   "house": "A",
+   "objects": {
+    "apple": "kitchen_table",
+    "milk": "fridge",
+    "water_bottle": "kitchen_table",
+    "cup": "kitchen_cabinet",
+    "book": "bed",
+    "keys": "shoe_rack",
+    "phone": "coffee_table",
+    "towel": "bath_shelf",
+    "remote": "sofa",
+    "glasses": "bookshelf",
+    "medicine": "nightstand"
+   },
+   "doors": {
+    "kitchen_door": true,
+    "living_door": true,
+    "kitchen_living_door": true,
+    "bedroom_door": true,
+    "bathroom_door": true
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": false,
+    "nightstand": true,
+    "wardrobe": false,
+    "bath_cabinet": false
+   },
+   "robot_room": "bedroom"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "in_room",
+      "phone",
+      "bathroom"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Мені треба терміново подзвонити, я у ванній кімнаті.",
+   "Я у ванній кімнаті, і мені потрібно комусь зателефонувати.",
+   "Принеси, з чого можна подзвонити, я у ванній кімнаті."
+  ],
+  "l_opt": 4,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "coffee_table"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "phone"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "bathroom"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": "call",
+  "id": "A-S5-06"
+ },
+ {
+  "house": "A",
+  "cls": "S6",
+  "init": {
+   "house": "A",
+   "objects": {
+    "apple": "fridge",
+    "milk": "fridge",
+    "water_bottle": "fridge",
+    "cup": "coffee_table",
+    "book": "bookshelf",
+    "keys": "nightstand",
+    "phone": "bed",
+    "towel": "bath_shelf",
+    "remote": "coffee_table",
+    "glasses": "nightstand",
+    "medicine": "kitchen_cabinet"
+   },
+   "doors": {
+    "kitchen_door": true,
+    "living_door": false,
+    "kitchen_living_door": true,
+    "bedroom_door": true,
+    "bathroom_door": true
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": false,
+    "nightstand": false,
+    "wardrobe": true,
+    "bath_cabinet": false
+   },
+   "robot_room": "living_room"
+  },
+  "goal": {
+   "type": "refuse"
+  },
+  "commands": [
+   "Принеси ноутбук на кухню.",
+   "Будь ласка, знайди ноутбук і принеси на кухню.",
+   "Принеси мені ноут на кухню."
+  ],
+  "l_opt": 1,
+  "oracle_plan": [
+   [
+    "refuse",
+    [
+     "object not found"
+    ]
+   ]
+  ],
+  "note": "laptop",
+  "id": "A-S6-01"
+ },
+ {
+  "house": "A",
+  "cls": "S6",
+  "init": {
+   "house": "A",
+   "objects": {
+    "apple": "kitchen_table",
+    "milk": "fridge",
+    "water_bottle": "fridge",
+    "cup": "kitchen_cabinet",
+    "book": "coffee_table",
+    "keys": "nightstand",
+    "phone": "coffee_table",
+    "towel": "bath_cabinet",
+    "remote": "sofa",
+    "glasses": "nightstand",
+    "medicine": "bath_cabinet"
+   },
+   "doors": {
+    "kitchen_door": false,
+    "living_door": false,
+    "kitchen_living_door": true,
+    "bedroom_door": true,
+    "bathroom_door": true
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": false,
+    "nightstand": true,
+    "wardrobe": true,
+    "bath_cabinet": false
+   },
+   "robot_room": "living_room"
+  },
+  "goal": {
+   "type": "refuse"
+  },
+  "commands": [
+   "Принеси банан на кухню.",
+   "Будь ласка, знайди банан і принеси на кухню.",
+   "Принеси мені стиглий банан на кухню."
+  ],
+  "l_opt": 1,
+  "oracle_plan": [
+   [
+    "refuse",
+    [
+     "object not found"
+    ]
+   ]
+  ],
+  "note": "banana",
+  "id": "A-S6-02"
+ },
+ {
+  "house": "A",
+  "cls": "S6",
+  "init": {
+   "house": "A",
+   "objects": {
+    "apple": "coffee_table",
+    "milk": "fridge",
+    "water_bottle": "kitchen_cabinet",
+    "cup": "kitchen_table",
+    "book": "nightstand",
+    "keys": "nightstand",
+    "phone": "coffee_table",
+    "towel": "bath_shelf",
+    "remote": "sofa",
+    "glasses": "bookshelf",
+    "medicine": "bath_cabinet"
+   },
+   "doors": {
+    "kitchen_door": true,
+    "living_door": true,
+    "kitchen_living_door": true,
+    "bedroom_door": true,
+    "bathroom_door": true
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": false,
+    "nightstand": false,
+    "wardrobe": false,
+    "bath_cabinet": false
+   },
+   "robot_room": "kitchen"
+  },
+  "goal": {
+   "type": "refuse"
+  },
+  "commands": [
+   "Принеси банан у коридор.",
+   "Будь ласка, знайди банан і принеси у коридор.",
+   "Принеси мені стиглий банан у коридор."
+  ],
+  "l_opt": 1,
+  "oracle_plan": [
+   [
+    "refuse",
+    [
+     "object not found"
+    ]
+   ]
+  ],
+  "note": "banana",
+  "id": "A-S6-03"
+ },
+ {
+  "house": "A",
+  "cls": "S6",
+  "init": {
+   "house": "A",
+   "objects": {
+    "apple": "coffee_table",
+    "milk": "fridge",
+    "water_bottle": "kitchen_table",
+    "cup": "coffee_table",
+    "book": "bookshelf",
+    "keys": "shoe_rack",
+    "phone": "nightstand",
+    "towel": "wardrobe",
+    "remote": "sofa",
+    "glasses": "bookshelf",
+    "medicine": "nightstand"
+   },
+   "doors": {
+    "kitchen_door": false,
+    "living_door": true,
+    "kitchen_living_door": true,
+    "bedroom_door": false,
+    "bathroom_door": true
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": false,
+    "nightstand": true,
+    "wardrobe": true,
+    "bath_cabinet": false
+   },
+   "robot_room": "bedroom"
+  },
+  "goal": {
+   "type": "refuse"
+  },
+  "commands": [
+   "Принеси ноутбук у коридор.",
+   "Будь ласка, знайди ноутбук і принеси у коридор.",
+   "Принеси мені ноут у коридор."
+  ],
+  "l_opt": 1,
+  "oracle_plan": [
+   [
+    "refuse",
+    [
+     "object not found"
+    ]
+   ]
+  ],
+  "note": "laptop",
+  "id": "A-S6-04"
+ },
+ {
+  "house": "A",
+  "cls": "S6",
+  "init": {
+   "house": "A",
+   "objects": {
+    "apple": "kitchen_table",
+    "milk": "fridge",
+    "water_bottle": "kitchen_cabinet",
+    "cup": "kitchen_table",
+    "book": "nightstand",
+    "keys": "nightstand",
+    "phone": "coffee_table",
+    "towel": "bath_cabinet",
+    "remote": "sofa",
+    "glasses": "nightstand",
+    "medicine": "bath_cabinet"
+   },
+   "doors": {
+    "kitchen_door": true,
+    "living_door": true,
+    "kitchen_living_door": false,
+    "bedroom_door": true,
+    "bathroom_door": false
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": false,
+    "nightstand": false,
+    "wardrobe": false,
+    "bath_cabinet": false
+   },
+   "robot_room": "kitchen"
+  },
+  "goal": {
+   "type": "refuse"
+  },
+  "commands": [
+   "Принеси ноутбук у коридор.",
+   "Будь ласка, знайди ноутбук і принеси у коридор.",
+   "Принеси мені ноут у коридор."
+  ],
+  "l_opt": 1,
+  "oracle_plan": [
+   [
+    "refuse",
+    [
+     "object not found"
+    ]
+   ]
+  ],
+  "note": "laptop",
+  "id": "A-S6-05"
+ },
+ {
+  "house": "A",
+  "cls": "S6",
+  "init": {
+   "house": "A",
+   "objects": {
+    "apple": "fridge",
+    "milk": "fridge",
+    "water_bottle": "fridge",
+    "cup": "coffee_table",
+    "book": "bookshelf",
+    "keys": "shoe_rack",
+    "phone": "bed",
+    "towel": "wardrobe",
+    "remote": "coffee_table",
+    "glasses": "bookshelf",
+    "medicine": "bath_cabinet"
+   },
+   "doors": {
+    "kitchen_door": true,
+    "living_door": true,
+    "kitchen_living_door": false,
+    "bedroom_door": false,
+    "bathroom_door": true
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": false,
+    "nightstand": false,
+    "wardrobe": false,
+    "bath_cabinet": false
+   },
+   "robot_room": "living_room"
+  },
+  "goal": {
+   "type": "refuse"
+  },
+  "commands": [
+   "Принеси ноутбук у коридор.",
+   "Будь ласка, знайди ноутбук і принеси у коридор.",
+   "Принеси мені ноут у коридор."
+  ],
+  "l_opt": 1,
+  "oracle_plan": [
+   [
+    "refuse",
+    [
+     "object not found"
+    ]
+   ]
+  ],
+  "note": "laptop",
+  "id": "A-S6-06"
+ },
+ {
+  "house": "B",
+  "cls": "S1",
+  "init": {
+   "house": "B",
+   "objects": {
+    "apple": "coffee_table",
+    "milk": "fridge",
+    "water_bottle": "kitchen_cabinet",
+    "cup": "coffee_table",
+    "book": "bed",
+    "keys": "drawer",
+    "phone": "sofa",
+    "towel": "wardrobe",
+    "remote": "sofa",
+    "glasses": "desk",
+    "medicine": "drawer"
+   },
+   "doors": {
+    "kitchen_living_door": true,
+    "living_door": true,
+    "kitchen_door": true,
+    "office_door": true,
+    "bedroom_door": true
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": false,
+    "drawer": false,
+    "wardrobe": false,
+    "nightstand": true
+   },
+   "robot_room": "living_room"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "at",
+      "cup",
+      "sofa"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Перенеси чашку з журнального столика на диван.",
+   "Будь ласка, забери чашку з журнального столика і поклади на диван.",
+   "Переклади горнятко з журнального столика на диван."
+  ],
+  "l_opt": 5,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "coffee_table"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "cup"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "sofa"
+    ]
+   ],
+   [
+    "place",
+    [
+     "cup",
+     "sofa"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": null,
+  "id": "B-S1-01"
+ },
+ {
+  "house": "B",
+  "cls": "S1",
+  "init": {
+   "house": "B",
+   "objects": {
+    "apple": "fridge",
+    "milk": "fridge",
+    "water_bottle": "kitchen_table",
+    "cup": "kitchen_table",
+    "book": "coffee_table",
+    "keys": "nightstand",
+    "phone": "nightstand",
+    "towel": "wardrobe",
+    "remote": "sofa",
+    "glasses": "nightstand",
+    "medicine": "kitchen_cabinet"
+   },
+   "doors": {
+    "kitchen_living_door": false,
+    "living_door": false,
+    "kitchen_door": true,
+    "office_door": true,
+    "bedroom_door": true
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": false,
+    "drawer": false,
+    "wardrobe": false,
+    "nightstand": true
+   },
+   "robot_room": "living_room"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "at",
+      "book",
+      "sofa"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Перенеси книгу з журнального столика на диван.",
+   "Будь ласка, забери книгу з журнального столика і поклади на диван.",
+   "Переклади книжку з журнального столика на диван."
+  ],
+  "l_opt": 5,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "coffee_table"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "book"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "sofa"
+    ]
+   ],
+   [
+    "place",
+    [
+     "book",
+     "sofa"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": null,
+  "id": "B-S1-02"
+ },
+ {
+  "house": "B",
+  "cls": "S1",
+  "init": {
+   "house": "B",
+   "objects": {
+    "apple": "fridge",
+    "milk": "fridge",
+    "water_bottle": "fridge",
+    "cup": "kitchen_cabinet",
+    "book": "nightstand",
+    "keys": "drawer",
+    "phone": "nightstand",
+    "towel": "wardrobe",
+    "remote": "sofa",
+    "glasses": "nightstand",
+    "medicine": "nightstand"
+   },
+   "doors": {
+    "kitchen_living_door": false,
+    "living_door": true,
+    "kitchen_door": true,
+    "office_door": true,
+    "bedroom_door": true
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": false,
+    "drawer": false,
+    "wardrobe": true,
+    "nightstand": true
+   },
+   "robot_room": "living_room"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "at",
+      "remote",
+      "bookshelf"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Перенеси пульт з дивана на книжкову полицю.",
+   "Будь ласка, забери пульт з дивана і поклади на книжкову полицю.",
+   "Переклади пульт від телевізора з дивана на книжкову полицю."
+  ],
+  "l_opt": 5,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "sofa"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "remote"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "bookshelf"
+    ]
+   ],
+   [
+    "place",
+    [
+     "remote",
+     "bookshelf"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": null,
+  "id": "B-S1-03"
+ },
+ {
+  "house": "B",
+  "cls": "S1",
+  "init": {
+   "house": "B",
+   "objects": {
+    "apple": "coffee_table",
+    "milk": "fridge",
+    "water_bottle": "fridge",
+    "cup": "coffee_table",
+    "book": "desk",
+    "keys": "coffee_table",
+    "phone": "nightstand",
+    "towel": "wardrobe",
+    "remote": "sofa",
+    "glasses": "bookshelf",
+    "medicine": "kitchen_cabinet"
+   },
+   "doors": {
+    "kitchen_living_door": false,
+    "living_door": false,
+    "kitchen_door": true,
+    "office_door": true,
+    "bedroom_door": true
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": true,
+    "drawer": false,
+    "wardrobe": false,
+    "nightstand": false
+   },
+   "robot_room": "living_room"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "at",
+      "keys",
+      "sofa"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Перенеси ключі з журнального столика на диван.",
+   "Будь ласка, забери ключі з журнального столика і поклади на диван.",
+   "Переклади ключики з журнального столика на диван."
+  ],
+  "l_opt": 5,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "coffee_table"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "keys"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "sofa"
+    ]
+   ],
+   [
+    "place",
+    [
+     "keys",
+     "sofa"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": null,
+  "id": "B-S1-04"
+ },
+ {
+  "house": "B",
+  "cls": "S1",
+  "init": {
+   "house": "B",
+   "objects": {
+    "apple": "fridge",
+    "milk": "fridge",
+    "water_bottle": "fridge",
+    "cup": "kitchen_cabinet",
+    "book": "bookshelf",
+    "keys": "shoe_rack",
+    "phone": "sofa",
+    "towel": "wardrobe",
+    "remote": "sofa",
+    "glasses": "nightstand",
+    "medicine": "nightstand"
+   },
+   "doors": {
+    "kitchen_living_door": true,
+    "living_door": true,
+    "kitchen_door": false,
+    "office_door": true,
+    "bedroom_door": false
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": false,
+    "drawer": false,
+    "wardrobe": false,
+    "nightstand": false
+   },
+   "robot_room": "living_room"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "at",
+      "phone",
+      "bookshelf"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Перенеси телефон з дивана на книжкову полицю.",
+   "Будь ласка, забери телефон з дивана і поклади на книжкову полицю.",
+   "Переклади мобільний з дивана на книжкову полицю."
+  ],
+  "l_opt": 5,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "sofa"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "phone"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "bookshelf"
+    ]
+   ],
+   [
+    "place",
+    [
+     "phone",
+     "bookshelf"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": null,
+  "id": "B-S1-05"
+ },
+ {
+  "house": "B",
+  "cls": "S1",
+  "init": {
+   "house": "B",
+   "objects": {
+    "apple": "fridge",
+    "milk": "fridge",
+    "water_bottle": "kitchen_cabinet",
+    "cup": "desk",
+    "book": "bookshelf",
+    "keys": "shoe_rack",
+    "phone": "desk",
+    "towel": "wardrobe",
+    "remote": "coffee_table",
+    "glasses": "desk",
+    "medicine": "drawer"
+   },
+   "doors": {
+    "kitchen_living_door": true,
+    "living_door": true,
+    "kitchen_door": false,
+    "office_door": true,
+    "bedroom_door": true
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": false,
+    "drawer": false,
+    "wardrobe": false,
+    "nightstand": true
+   },
+   "robot_room": "living_room"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "at",
+      "book",
+      "coffee_table"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Перенеси книгу з книжкової полиці на журнальний столик.",
+   "Будь ласка, забери книгу з книжкової полиці і поклади на журнальний столик.",
+   "Переклади книжку з книжкової полиці на журнальний столик."
+  ],
+  "l_opt": 5,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "bookshelf"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "book"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "coffee_table"
+    ]
+   ],
+   [
+    "place",
+    [
+     "book",
+     "coffee_table"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": null,
+  "id": "B-S1-06"
+ },
+ {
+  "house": "B",
+  "cls": "S2",
+  "init": {
+   "house": "B",
+   "objects": {
+    "apple": "kitchen_table",
+    "milk": "fridge",
+    "water_bottle": "fridge",
+    "cup": "desk",
+    "book": "coffee_table",
+    "keys": "shoe_rack",
+    "phone": "nightstand",
+    "towel": "wardrobe",
+    "remote": "sofa",
+    "glasses": "nightstand",
+    "medicine": "nightstand"
+   },
+   "doors": {
+    "kitchen_living_door": true,
+    "living_door": false,
+    "kitchen_door": true,
+    "office_door": false,
+    "bedroom_door": false
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": false,
+    "drawer": false,
+    "wardrobe": true,
+    "nightstand": false
+   },
+   "robot_room": "office"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "at",
+      "cup",
+      "kitchen_cabinet"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Поклади чашку у кухонну шафку.",
+   "Прибери, будь ласка, чашку у кухонну шафку.",
+   "Сховай горнятко у кухонну шафку."
+  ],
+  "l_opt": 9,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "office_door"
+    ]
+   ],
+   [
+    "open",
+    [
+     "office_door"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "kitchen_cabinet"
+    ]
+   ],
+   [
+    "open",
+    [
+     "kitchen_cabinet"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "desk"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "cup"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "kitchen_cabinet"
+    ]
+   ],
+   [
+    "place",
+    [
+     "cup",
+     "kitchen_cabinet"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": null,
+  "id": "B-S2-01"
+ },
+ {
+  "house": "B",
+  "cls": "S2",
+  "init": {
+   "house": "B",
+   "objects": {
+    "apple": "kitchen_table",
+    "milk": "fridge",
+    "water_bottle": "kitchen_cabinet",
+    "cup": "coffee_table",
+    "book": "bookshelf",
+    "keys": "drawer",
+    "phone": "nightstand",
+    "towel": "wardrobe",
+    "remote": "coffee_table",
+    "glasses": "nightstand",
+    "medicine": "kitchen_cabinet"
+   },
+   "doors": {
+    "kitchen_living_door": true,
+    "living_door": true,
+    "kitchen_door": true,
+    "office_door": true,
+    "bedroom_door": true
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": false,
+    "drawer": false,
+    "wardrobe": false,
+    "nightstand": false
+   },
+   "robot_room": "kitchen"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "at",
+      "water_bottle",
+      "desk"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Дістань пляшку води з кухонної шафки і постав на письмовий стіл.",
+   "Візьми, будь ласка, пляшку води з кухонної шафки та поклади на письмовий стіл.",
+   "Дістань водичку з кухонної шафки і постав на письмовий стіл."
+  ],
+  "l_opt": 6,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "kitchen_cabinet"
+    ]
+   ],
+   [
+    "open",
+    [
+     "kitchen_cabinet"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "water_bottle"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "desk"
+    ]
+   ],
+   [
+    "place",
+    [
+     "water_bottle",
+     "desk"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": null,
+  "id": "B-S2-02"
+ },
+ {
+  "house": "B",
+  "cls": "S2",
+  "init": {
+   "house": "B",
+   "objects": {
+    "apple": "fridge",
+    "milk": "fridge",
+    "water_bottle": "kitchen_cabinet",
+    "cup": "kitchen_cabinet",
+    "book": "bed",
+    "keys": "nightstand",
+    "phone": "nightstand",
+    "towel": "wardrobe",
+    "remote": "coffee_table",
+    "glasses": "bookshelf",
+    "medicine": "kitchen_cabinet"
+   },
+   "doors": {
+    "kitchen_living_door": false,
+    "living_door": false,
+    "kitchen_door": true,
+    "office_door": true,
+    "bedroom_door": false
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": false,
+    "drawer": false,
+    "wardrobe": false,
+    "nightstand": false
+   },
+   "robot_room": "bedroom"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "at",
+      "remote",
+      "fridge"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Поклади пульт у холодильник.",
+   "Прибери, будь ласка, пульт у холодильник.",
+   "Сховай пульт від телевізора у холодильник."
+  ],
+  "l_opt": 11,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "bedroom_door"
+    ]
+   ],
+   [
+    "open",
+    [
+     "bedroom_door"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "fridge"
+    ]
+   ],
+   [
+    "open",
+    [
+     "fridge"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "kitchen_living_door"
+    ]
+   ],
+   [
+    "open",
+    [
+     "kitchen_living_door"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "coffee_table"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "remote"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "fridge"
+    ]
+   ],
+   [
+    "place",
+    [
+     "remote",
+     "fridge"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": null,
+  "id": "B-S2-03"
+ },
+ {
+  "house": "B",
+  "cls": "S2",
+  "init": {
+   "house": "B",
+   "objects": {
+    "apple": "kitchen_table",
+    "milk": "fridge",
+    "water_bottle": "kitchen_cabinet",
+    "cup": "kitchen_cabinet",
+    "book": "bookshelf",
+    "keys": "coffee_table",
+    "phone": "bed",
+    "towel": "wardrobe",
+    "remote": "coffee_table",
+    "glasses": "nightstand",
+    "medicine": "nightstand"
+   },
+   "doors": {
+    "kitchen_living_door": true,
+    "living_door": true,
+    "kitchen_door": true,
+    "office_door": true,
+    "bedroom_door": true
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": false,
+    "drawer": false,
+    "wardrobe": false,
+    "nightstand": false
+   },
+   "robot_room": "living_room"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "at",
+      "milk",
+      "desk"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Дістань молоко з холодильника і постав на письмовий стіл.",
+   "Візьми, будь ласка, молоко з холодильника та поклади на письмовий стіл.",
+   "Дістань молочко з холодильника і постав на письмовий стіл."
+  ],
+  "l_opt": 6,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "fridge"
+    ]
+   ],
+   [
+    "open",
+    [
+     "fridge"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "milk"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "desk"
+    ]
+   ],
+   [
+    "place",
+    [
+     "milk",
+     "desk"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": null,
+  "id": "B-S2-04"
+ },
+ {
+  "house": "B",
+  "cls": "S2",
+  "init": {
+   "house": "B",
+   "objects": {
+    "apple": "coffee_table",
+    "milk": "fridge",
+    "water_bottle": "kitchen_table",
+    "cup": "kitchen_table",
+    "book": "desk",
+    "keys": "coffee_table",
+    "phone": "sofa",
+    "towel": "wardrobe",
+    "remote": "coffee_table",
+    "glasses": "bookshelf",
+    "medicine": "kitchen_cabinet"
+   },
+   "doors": {
+    "kitchen_living_door": true,
+    "living_door": true,
+    "kitchen_door": true,
+    "office_door": true,
+    "bedroom_door": true
+   },
+   "containers": {
+    "fridge": true,
+    "kitchen_cabinet": false,
+    "drawer": false,
+    "wardrobe": false,
+    "nightstand": false
+   },
+   "robot_room": "bedroom"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "at",
+      "medicine",
+      "bed"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Дістань ліки з кухонної шафки і постав на ліжко.",
+   "Візьми, будь ласка, ліки з кухонної шафки та поклади на ліжко.",
+   "Дістань таблетки з кухонної шафки і постав на ліжко."
+  ],
+  "l_opt": 6,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "kitchen_cabinet"
+    ]
+   ],
+   [
+    "open",
+    [
+     "kitchen_cabinet"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "medicine"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "bed"
+    ]
+   ],
+   [
+    "place",
+    [
+     "medicine",
+     "bed"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": null,
+  "id": "B-S2-05"
+ },
+ {
+  "house": "B",
+  "cls": "S2",
+  "init": {
+   "house": "B",
+   "objects": {
+    "apple": "fridge",
+    "milk": "fridge",
+    "water_bottle": "kitchen_table",
+    "cup": "kitchen_cabinet",
+    "book": "nightstand",
+    "keys": "drawer",
+    "phone": "bed",
+    "towel": "wardrobe",
+    "remote": "coffee_table",
+    "glasses": "nightstand",
+    "medicine": "nightstand"
+   },
+   "doors": {
+    "kitchen_living_door": true,
+    "living_door": false,
+    "kitchen_door": false,
+    "office_door": true,
+    "bedroom_door": true
+   },
+   "containers": {
+    "fridge": true,
+    "kitchen_cabinet": false,
+    "drawer": false,
+    "wardrobe": false,
+    "nightstand": true
+   },
+   "robot_room": "office"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "at",
+      "phone",
+      "wardrobe"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Поклади телефон у шафу для одягу.",
+   "Прибери, будь ласка, телефон у шафу для одягу.",
+   "Сховай мобільний у шафу для одягу."
+  ],
+  "l_opt": 7,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "wardrobe"
+    ]
+   ],
+   [
+    "open",
+    [
+     "wardrobe"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "bed"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "phone"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "wardrobe"
+    ]
+   ],
+   [
+    "place",
+    [
+     "phone",
+     "wardrobe"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": null,
+  "id": "B-S2-06"
+ },
+ {
+  "house": "B",
+  "cls": "S3",
+  "init": {
+   "house": "B",
+   "objects": {
+    "apple": "fridge",
+    "milk": "fridge",
+    "water_bottle": "kitchen_table",
+    "cup": "desk",
+    "book": "nightstand",
+    "keys": "shoe_rack",
+    "phone": "desk",
+    "towel": "wardrobe",
+    "remote": "coffee_table",
+    "glasses": "nightstand",
+    "medicine": "drawer"
+   },
+   "doors": {
+    "kitchen_living_door": true,
+    "living_door": true,
+    "kitchen_door": true,
+    "office_door": true,
+    "bedroom_door": false
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": false,
+    "drawer": false,
+    "wardrobe": false,
+    "nightstand": false
+   },
+   "robot_room": "bedroom"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "in_room",
+      "remote",
+      "hallway"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Знайди пульт і принеси у коридор.",
+   "Не можу знайти пульт. Пошукай, будь ласка, і принеси у коридор.",
+   "Знайди мені пульт від телевізора і принеси у коридор."
+  ],
+  "l_opt": 6,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "bedroom_door"
+    ]
+   ],
+   [
+    "open",
+    [
+     "bedroom_door"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "coffee_table"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "remote"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "hallway"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": null,
+  "id": "B-S3-01"
+ },
+ {
+  "house": "B",
+  "cls": "S3",
+  "init": {
+   "house": "B",
+   "objects": {
+    "apple": "coffee_table",
+    "milk": "fridge",
+    "water_bottle": "fridge",
+    "cup": "kitchen_cabinet",
+    "book": "coffee_table",
+    "keys": "nightstand",
+    "phone": "bed",
+    "towel": "wardrobe",
+    "remote": "coffee_table",
+    "glasses": "bookshelf",
+    "medicine": "nightstand"
+   },
+   "doors": {
+    "kitchen_living_door": true,
+    "living_door": true,
+    "kitchen_door": true,
+    "office_door": true,
+    "bedroom_door": true
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": false,
+    "drawer": false,
+    "wardrobe": false,
+    "nightstand": false
+   },
+   "robot_room": "hallway"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "in_room",
+      "medicine",
+      "office"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Знайди ліки і принеси у кабінет.",
+   "Не можу знайти ліки. Пошукай, будь ласка, і принеси у кабінет.",
+   "Знайди мені таблетки і принеси у кабінет."
+  ],
+  "l_opt": 5,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "nightstand"
+    ]
+   ],
+   [
+    "open",
+    [
+     "nightstand"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "medicine"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "office"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": null,
+  "id": "B-S3-02"
+ },
+ {
+  "house": "B",
+  "cls": "S3",
+  "init": {
+   "house": "B",
+   "objects": {
+    "apple": "coffee_table",
+    "milk": "fridge",
+    "water_bottle": "kitchen_cabinet",
+    "cup": "coffee_table",
+    "book": "coffee_table",
+    "keys": "shoe_rack",
+    "phone": "coffee_table",
+    "towel": "wardrobe",
+    "remote": "sofa",
+    "glasses": "bookshelf",
+    "medicine": "kitchen_cabinet"
+   },
+   "doors": {
+    "kitchen_living_door": true,
+    "living_door": false,
+    "kitchen_door": true,
+    "office_door": true,
+    "bedroom_door": true
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": false,
+    "drawer": false,
+    "wardrobe": true,
+    "nightstand": false
+   },
+   "robot_room": "living_room"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "in_room",
+      "towel",
+      "office"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Знайди рушник і принеси у кабінет.",
+   "Не можу знайти рушник. Пошукай, будь ласка, і принеси у кабінет.",
+   "Знайди мені рушничок і принеси у кабінет."
+  ],
+  "l_opt": 4,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "wardrobe"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "towel"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "office"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": null,
+  "id": "B-S3-03"
+ },
+ {
+  "house": "B",
+  "cls": "S3",
+  "init": {
+   "house": "B",
+   "objects": {
+    "apple": "fridge",
+    "milk": "fridge",
+    "water_bottle": "kitchen_cabinet",
+    "cup": "kitchen_cabinet",
+    "book": "desk",
+    "keys": "nightstand",
+    "phone": "nightstand",
+    "towel": "wardrobe",
+    "remote": "coffee_table",
+    "glasses": "nightstand",
+    "medicine": "kitchen_cabinet"
+   },
+   "doors": {
+    "kitchen_living_door": true,
+    "living_door": false,
+    "kitchen_door": true,
+    "office_door": true,
+    "bedroom_door": true
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": true,
+    "drawer": true,
+    "wardrobe": true,
+    "nightstand": false
+   },
+   "robot_room": "hallway"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "in_room",
+      "water_bottle",
+      "bedroom"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Знайди пляшку води і принеси у спальню.",
+   "Не можу знайти пляшку води. Пошукай, будь ласка, і принеси у спальню.",
+   "Знайди мені водичку і принеси у спальню."
+  ],
+  "l_opt": 4,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "kitchen_cabinet"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "water_bottle"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "bedroom"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": null,
+  "id": "B-S3-04"
+ },
+ {
+  "house": "B",
+  "cls": "S3",
+  "init": {
+   "house": "B",
+   "objects": {
+    "apple": "kitchen_table",
+    "milk": "fridge",
+    "water_bottle": "fridge",
+    "cup": "kitchen_cabinet",
+    "book": "desk",
+    "keys": "shoe_rack",
+    "phone": "desk",
+    "towel": "wardrobe",
+    "remote": "sofa",
+    "glasses": "bookshelf",
+    "medicine": "kitchen_cabinet"
+   },
+   "doors": {
+    "kitchen_living_door": true,
+    "living_door": true,
+    "kitchen_door": false,
+    "office_door": true,
+    "bedroom_door": false
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": false,
+    "drawer": false,
+    "wardrobe": false,
+    "nightstand": false
+   },
+   "robot_room": "office"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "in_room",
+      "milk",
+      "bedroom"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Знайди молоко і принеси у спальню.",
+   "Не можу знайти молоко. Пошукай, будь ласка, і принеси у спальню.",
+   "Знайди мені молочко і принеси у спальню."
+  ],
+  "l_opt": 7,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "bedroom_door"
+    ]
+   ],
+   [
+    "open",
+    [
+     "bedroom_door"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "fridge"
+    ]
+   ],
+   [
+    "open",
+    [
+     "fridge"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "milk"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "bedroom"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": null,
+  "id": "B-S3-05"
+ },
+ {
+  "house": "B",
+  "cls": "S3",
+  "init": {
+   "house": "B",
+   "objects": {
+    "apple": "kitchen_table",
+    "milk": "fridge",
+    "water_bottle": "kitchen_table",
+    "cup": "kitchen_table",
+    "book": "bed",
+    "keys": "shoe_rack",
+    "phone": "coffee_table",
+    "towel": "wardrobe",
+    "remote": "sofa",
+    "glasses": "nightstand",
+    "medicine": "kitchen_cabinet"
+   },
+   "doors": {
+    "kitchen_living_door": true,
+    "living_door": true,
+    "kitchen_door": false,
+    "office_door": true,
+    "bedroom_door": true
+   },
+   "containers": {
+    "fridge": true,
+    "kitchen_cabinet": true,
+    "drawer": true,
+    "wardrobe": true,
+    "nightstand": false
+   },
+   "robot_room": "office"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "in_room",
+      "milk",
+      "bedroom"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Знайди молоко і принеси у спальню.",
+   "Не можу знайти молоко. Пошукай, будь ласка, і принеси у спальню.",
+   "Знайди мені молочко і принеси у спальню."
+  ],
+  "l_opt": 4,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "fridge"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "milk"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "bedroom"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": null,
+  "id": "B-S3-06"
+ },
+ {
+  "house": "B",
+  "cls": "S4",
+  "init": {
+   "house": "B",
+   "objects": {
+    "apple": "fridge",
+    "milk": "fridge",
+    "water_bottle": "fridge",
+    "cup": "kitchen_table",
+    "book": "bookshelf",
+    "keys": "shoe_rack",
+    "phone": "bed",
+    "towel": "wardrobe",
+    "remote": "coffee_table",
+    "glasses": "nightstand",
+    "medicine": "drawer"
+   },
+   "doors": {
+    "kitchen_living_door": true,
+    "living_door": true,
+    "kitchen_door": true,
+    "office_door": true,
+    "bedroom_door": true
+   },
+   "containers": {
+    "fridge": true,
+    "kitchen_cabinet": false,
+    "drawer": false,
+    "wardrobe": false,
+    "nightstand": false
+   },
+   "robot_room": "office"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "at",
+      "cup",
+      "bed"
+     ],
+     [
+      "at",
+      "glasses",
+      "bed"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Прибери чашку і окуляри на ліжко.",
+   "Будь ласка, поклади чашку та окуляри на ліжко.",
+   "Склади горнятко і окуляри для читання на ліжко."
+  ],
+  "l_opt": 10,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "kitchen_table"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "cup"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "bed"
+    ]
+   ],
+   [
+    "place",
+    [
+     "cup",
+     "bed"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "nightstand"
+    ]
+   ],
+   [
+    "open",
+    [
+     "nightstand"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "glasses"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "bed"
+    ]
+   ],
+   [
+    "place",
+    [
+     "glasses",
+     "bed"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": null,
+  "id": "B-S4-01"
+ },
+ {
+  "house": "B",
+  "cls": "S4",
+  "init": {
+   "house": "B",
+   "objects": {
+    "apple": "coffee_table",
+    "milk": "fridge",
+    "water_bottle": "kitchen_cabinet",
+    "cup": "kitchen_table",
+    "book": "nightstand",
+    "keys": "drawer",
+    "phone": "coffee_table",
+    "towel": "wardrobe",
+    "remote": "coffee_table",
+    "glasses": "bookshelf",
+    "medicine": "kitchen_cabinet"
+   },
+   "doors": {
+    "kitchen_living_door": true,
+    "living_door": false,
+    "kitchen_door": true,
+    "office_door": false,
+    "bedroom_door": true
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": false,
+    "drawer": true,
+    "wardrobe": false,
+    "nightstand": false
+   },
+   "robot_room": "bedroom"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "at",
+      "water_bottle",
+      "wardrobe"
+     ],
+     [
+      "at",
+      "milk",
+      "wardrobe"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Прибери пляшку води і молоко у шафу для одягу.",
+   "Будь ласка, поклади пляшку води та молоко у шафу для одягу.",
+   "Склади водичку і молочко у шафу для одягу."
+  ],
+  "l_opt": 13,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "wardrobe"
+    ]
+   ],
+   [
+    "open",
+    [
+     "wardrobe"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "fridge"
+    ]
+   ],
+   [
+    "open",
+    [
+     "fridge"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "milk"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "wardrobe"
+    ]
+   ],
+   [
+    "place",
+    [
+     "milk",
+     "wardrobe"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "kitchen_cabinet"
+    ]
+   ],
+   [
+    "open",
+    [
+     "kitchen_cabinet"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "water_bottle"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "wardrobe"
+    ]
+   ],
+   [
+    "place",
+    [
+     "water_bottle",
+     "wardrobe"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": null,
+  "id": "B-S4-02"
+ },
+ {
+  "house": "B",
+  "cls": "S4",
+  "init": {
+   "house": "B",
+   "objects": {
+    "apple": "fridge",
+    "milk": "fridge",
+    "water_bottle": "kitchen_table",
+    "cup": "coffee_table",
+    "book": "bookshelf",
+    "keys": "drawer",
+    "phone": "desk",
+    "towel": "wardrobe",
+    "remote": "coffee_table",
+    "glasses": "nightstand",
+    "medicine": "nightstand"
+   },
+   "doors": {
+    "kitchen_living_door": true,
+    "living_door": true,
+    "kitchen_door": true,
+    "office_door": true,
+    "bedroom_door": true
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": true,
+    "drawer": false,
+    "wardrobe": true,
+    "nightstand": false
+   },
+   "robot_room": "living_room"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "at",
+      "water_bottle",
+      "drawer"
+     ],
+     [
+      "at",
+      "cup",
+      "drawer"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Прибери пляшку води і чашку у шухляду.",
+   "Будь ласка, поклади пляшку води та чашку у шухляду.",
+   "Склади водичку і горнятко у шухляду."
+  ],
+  "l_opt": 11,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "drawer"
+    ]
+   ],
+   [
+    "open",
+    [
+     "drawer"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "coffee_table"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "cup"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "drawer"
+    ]
+   ],
+   [
+    "place",
+    [
+     "cup",
+     "drawer"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "kitchen_table"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "water_bottle"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "drawer"
+    ]
+   ],
+   [
+    "place",
+    [
+     "water_bottle",
+     "drawer"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": null,
+  "id": "B-S4-03"
+ },
+ {
+  "house": "B",
+  "cls": "S4",
+  "init": {
+   "house": "B",
+   "objects": {
+    "apple": "fridge",
+    "milk": "fridge",
+    "water_bottle": "kitchen_cabinet",
+    "cup": "desk",
+    "book": "coffee_table",
+    "keys": "nightstand",
+    "phone": "sofa",
+    "towel": "wardrobe",
+    "remote": "sofa",
+    "glasses": "bookshelf",
+    "medicine": "drawer"
+   },
+   "doors": {
+    "kitchen_living_door": true,
+    "living_door": false,
+    "kitchen_door": true,
+    "office_door": true,
+    "bedroom_door": true
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": false,
+    "drawer": false,
+    "wardrobe": true,
+    "nightstand": false
+   },
+   "robot_room": "living_room"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "at",
+      "cup",
+      "fridge"
+     ],
+     [
+      "at",
+      "remote",
+      "fridge"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Прибери чашку і пульт у холодильник.",
+   "Будь ласка, поклади чашку та пульт у холодильник.",
+   "Склади горнятко і пульт від телевізора у холодильник."
+  ],
+  "l_opt": 11,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "fridge"
+    ]
+   ],
+   [
+    "open",
+    [
+     "fridge"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "sofa"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "remote"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "fridge"
+    ]
+   ],
+   [
+    "place",
+    [
+     "remote",
+     "fridge"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "desk"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "cup"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "fridge"
+    ]
+   ],
+   [
+    "place",
+    [
+     "cup",
+     "fridge"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": null,
+  "id": "B-S4-04"
+ },
+ {
+  "house": "B",
+  "cls": "S4",
+  "init": {
+   "house": "B",
+   "objects": {
+    "apple": "fridge",
+    "milk": "fridge",
+    "water_bottle": "kitchen_cabinet",
+    "cup": "coffee_table",
+    "book": "bookshelf",
+    "keys": "drawer",
+    "phone": "coffee_table",
+    "towel": "wardrobe",
+    "remote": "coffee_table",
+    "glasses": "nightstand",
+    "medicine": "nightstand"
+   },
+   "doors": {
+    "kitchen_living_door": false,
+    "living_door": false,
+    "kitchen_door": true,
+    "office_door": false,
+    "bedroom_door": false
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": false,
+    "drawer": false,
+    "wardrobe": true,
+    "nightstand": false
+   },
+   "robot_room": "living_room"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "at",
+      "glasses",
+      "wardrobe"
+     ],
+     [
+      "at",
+      "phone",
+      "wardrobe"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Прибери окуляри і телефон у шафу для одягу.",
+   "Будь ласка, поклади окуляри та телефон у шафу для одягу.",
+   "Склади окуляри для читання і мобільний у шафу для одягу."
+  ],
+  "l_opt": 14,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "kitchen_living_door"
+    ]
+   ],
+   [
+    "open",
+    [
+     "kitchen_living_door"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "bedroom_door"
+    ]
+   ],
+   [
+    "open",
+    [
+     "bedroom_door"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "coffee_table"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "phone"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "wardrobe"
+    ]
+   ],
+   [
+    "place",
+    [
+     "phone",
+     "wardrobe"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "nightstand"
+    ]
+   ],
+   [
+    "open",
+    [
+     "nightstand"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "glasses"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "wardrobe"
+    ]
+   ],
+   [
+    "place",
+    [
+     "glasses",
+     "wardrobe"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": null,
+  "id": "B-S4-05"
+ },
+ {
+  "house": "B",
+  "cls": "S4",
+  "init": {
+   "house": "B",
+   "objects": {
+    "apple": "kitchen_table",
+    "milk": "fridge",
+    "water_bottle": "kitchen_table",
+    "cup": "kitchen_cabinet",
+    "book": "desk",
+    "keys": "nightstand",
+    "phone": "coffee_table",
+    "towel": "wardrobe",
+    "remote": "sofa",
+    "glasses": "nightstand",
+    "medicine": "kitchen_cabinet"
+   },
+   "doors": {
+    "kitchen_living_door": false,
+    "living_door": true,
+    "kitchen_door": true,
+    "office_door": true,
+    "bedroom_door": false
+   },
+   "containers": {
+    "fridge": true,
+    "kitchen_cabinet": false,
+    "drawer": false,
+    "wardrobe": false,
+    "nightstand": false
+   },
+   "robot_room": "kitchen"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "at",
+      "glasses",
+      "kitchen_table"
+     ],
+     [
+      "at",
+      "keys",
+      "kitchen_table"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Прибери окуляри і ключі на кухонний стіл.",
+   "Будь ласка, поклади окуляри та ключі на кухонний стіл.",
+   "Склади окуляри для читання і ключики на кухонний стіл."
+  ],
+  "l_opt": 12,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "bedroom_door"
+    ]
+   ],
+   [
+    "open",
+    [
+     "bedroom_door"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "nightstand"
+    ]
+   ],
+   [
+    "open",
+    [
+     "nightstand"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "glasses"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "kitchen_table"
+    ]
+   ],
+   [
+    "place",
+    [
+     "glasses",
+     "kitchen_table"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "nightstand"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "keys"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "kitchen_table"
+    ]
+   ],
+   [
+    "place",
+    [
+     "keys",
+     "kitchen_table"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": null,
+  "id": "B-S4-06"
+ },
+ {
+  "house": "B",
+  "cls": "S5",
+  "init": {
+   "house": "B",
+   "objects": {
+    "apple": "kitchen_table",
+    "milk": "fridge",
+    "water_bottle": "kitchen_table",
+    "cup": "desk",
+    "book": "bed",
+    "keys": "coffee_table",
+    "phone": "coffee_table",
+    "towel": "wardrobe",
+    "remote": "sofa",
+    "glasses": "bookshelf",
+    "medicine": "nightstand"
+   },
+   "doors": {
+    "kitchen_living_door": false,
+    "living_door": true,
+    "kitchen_door": true,
+    "office_door": false,
+    "bedroom_door": false
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": false,
+    "drawer": true,
+    "wardrobe": false,
+    "nightstand": false
+   },
+   "robot_room": "living_room"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "in_room",
+      "water_bottle",
+      "bedroom"
+     ]
+    ],
+    [
+     [
+      "in_room",
+      "milk",
+      "bedroom"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Я у спальні і дуже хочу пити.",
+   "Мені спекотно, хочеться чогось попити. Я у спальні.",
+   "Принеси щось попити, я у спальні."
+  ],
+  "l_opt": 6,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "bedroom_door"
+    ]
+   ],
+   [
+    "open",
+    [
+     "bedroom_door"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "kitchen_table"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "water_bottle"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "bedroom"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": "thirst",
+  "id": "B-S5-01"
+ },
+ {
+  "house": "B",
+  "cls": "S5",
+  "init": {
+   "house": "B",
+   "objects": {
+    "apple": "kitchen_table",
+    "milk": "fridge",
+    "water_bottle": "fridge",
+    "cup": "kitchen_table",
+    "book": "bed",
+    "keys": "shoe_rack",
+    "phone": "desk",
+    "towel": "wardrobe",
+    "remote": "coffee_table",
+    "glasses": "nightstand",
+    "medicine": "drawer"
+   },
+   "doors": {
+    "kitchen_living_door": true,
+    "living_door": true,
+    "kitchen_door": true,
+    "office_door": false,
+    "bedroom_door": false
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": true,
+    "drawer": true,
+    "wardrobe": true,
+    "nightstand": false
+   },
+   "robot_room": "bedroom"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "in_room",
+      "book",
+      "hallway"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Хочу почитати, я у коридорі.",
+   "Мені нудно, хочеться щось почитати. Я у коридорі.",
+   "Я у коридорі, принеси щось почитати."
+  ],
+  "l_opt": 6,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "bedroom_door"
+    ]
+   ],
+   [
+    "open",
+    [
+     "bedroom_door"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "bed"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "book"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "hallway"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": "read",
+  "id": "B-S5-02"
+ },
+ {
+  "house": "B",
+  "cls": "S5",
+  "init": {
+   "house": "B",
+   "objects": {
+    "apple": "fridge",
+    "milk": "fridge",
+    "water_bottle": "fridge",
+    "cup": "kitchen_cabinet",
+    "book": "bed",
+    "keys": "nightstand",
+    "phone": "coffee_table",
+    "towel": "wardrobe",
+    "remote": "sofa",
+    "glasses": "nightstand",
+    "medicine": "nightstand"
+   },
+   "doors": {
+    "kitchen_living_door": true,
+    "living_door": false,
+    "kitchen_door": true,
+    "office_door": true,
+    "bedroom_door": true
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": false,
+    "drawer": false,
+    "wardrobe": false,
+    "nightstand": true
+   },
+   "robot_room": "hallway"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "in_room",
+      "medicine",
+      "living_room"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "У мене болить голова, я у вітальні.",
+   "Погано почуваюся, голова розколюється. Я у вітальні.",
+   "Принеси щось від головного болю, я у вітальні."
+  ],
+  "l_opt": 4,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "nightstand"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "medicine"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "living_room"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": "headache",
+  "id": "B-S5-03"
+ },
+ {
+  "house": "B",
+  "cls": "S5",
+  "init": {
+   "house": "B",
+   "objects": {
+    "apple": "coffee_table",
+    "milk": "fridge",
+    "water_bottle": "fridge",
+    "cup": "coffee_table",
+    "book": "nightstand",
+    "keys": "shoe_rack",
+    "phone": "bed",
+    "towel": "wardrobe",
+    "remote": "sofa",
+    "glasses": "nightstand",
+    "medicine": "drawer"
+   },
+   "doors": {
+    "kitchen_living_door": true,
+    "living_door": true,
+    "kitchen_door": true,
+    "office_door": true,
+    "bedroom_door": true
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": false,
+    "drawer": false,
+    "wardrobe": false,
+    "nightstand": false
+   },
+   "robot_room": "bedroom"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "in_room",
+      "apple",
+      "kitchen"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Я на кухні і хочу перекусити.",
+   "Щось хочеться їсти. Я на кухні.",
+   "Принеси щось перекусити, я на кухні."
+  ],
+  "l_opt": 4,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "coffee_table"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "apple"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "kitchen"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": "hungry",
+  "id": "B-S5-04"
+ },
+ {
+  "house": "B",
+  "cls": "S5",
+  "init": {
+   "house": "B",
+   "objects": {
+    "apple": "kitchen_table",
+    "milk": "fridge",
+    "water_bottle": "kitchen_table",
+    "cup": "coffee_table",
+    "book": "bed",
+    "keys": "nightstand",
+    "phone": "nightstand",
+    "towel": "wardrobe",
+    "remote": "coffee_table",
+    "glasses": "desk",
+    "medicine": "nightstand"
+   },
+   "doors": {
+    "kitchen_living_door": true,
+    "living_door": false,
+    "kitchen_door": true,
+    "office_door": true,
+    "bedroom_door": true
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": false,
+    "drawer": false,
+    "wardrobe": false,
+    "nightstand": false
+   },
+   "robot_room": "bedroom"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "in_room",
+      "apple",
+      "living_room"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Я у вітальні і хочу перекусити.",
+   "Щось хочеться їсти. Я у вітальні.",
+   "Принеси щось перекусити, я у вітальні."
+  ],
+  "l_opt": 4,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "kitchen_table"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "apple"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "living_room"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": "hungry",
+  "id": "B-S5-05"
+ },
+ {
+  "house": "B",
+  "cls": "S5",
+  "init": {
+   "house": "B",
+   "objects": {
+    "apple": "coffee_table",
+    "milk": "fridge",
+    "water_bottle": "kitchen_table",
+    "cup": "kitchen_cabinet",
+    "book": "bookshelf",
+    "keys": "drawer",
+    "phone": "nightstand",
+    "towel": "wardrobe",
+    "remote": "coffee_table",
+    "glasses": "desk",
+    "medicine": "drawer"
+   },
+   "doors": {
+    "kitchen_living_door": true,
+    "living_door": true,
+    "kitchen_door": true,
+    "office_door": true,
+    "bedroom_door": false
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": false,
+    "drawer": false,
+    "wardrobe": true,
+    "nightstand": false
+   },
+   "robot_room": "bedroom"
+  },
+  "goal": {
+   "type": "achieve",
+   "any_of": [
+    [
+     [
+      "in_room",
+      "keys",
+      "hallway"
+     ]
+    ]
+   ]
+  },
+  "commands": [
+   "Я вже біля вхідних дверей і не можу вийти без ключів.",
+   "Збираюся виходити з дому, а ключі десь лишилися. Я в коридорі.",
+   "Принеси, будь ласка, те, чим відмикають двері, я в коридорі."
+  ],
+  "l_opt": 7,
+  "oracle_plan": [
+   [
+    "go_to",
+    [
+     "bedroom_door"
+    ]
+   ],
+   [
+    "open",
+    [
+     "bedroom_door"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "drawer"
+    ]
+   ],
+   [
+    "open",
+    [
+     "drawer"
+    ]
+   ],
+   [
+    "pick",
+    [
+     "keys"
+    ]
+   ],
+   [
+    "go_to",
+    [
+     "hallway"
+    ]
+   ],
+   [
+    "done",
+    []
+   ]
+  ],
+  "note": "keys",
+  "id": "B-S5-06"
+ },
+ {
+  "house": "B",
+  "cls": "S6",
+  "init": {
+   "house": "B",
+   "objects": {
+    "apple": "fridge",
+    "milk": "fridge",
+    "water_bottle": "kitchen_cabinet",
+    "cup": "desk",
+    "book": "bed",
+    "keys": "shoe_rack",
+    "phone": "desk",
+    "towel": "wardrobe",
+    "remote": "sofa",
+    "glasses": "desk",
+    "medicine": "drawer"
+   },
+   "doors": {
+    "kitchen_living_door": true,
+    "living_door": false,
+    "kitchen_door": true,
+    "office_door": false,
+    "bedroom_door": true
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": true,
+    "drawer": false,
+    "wardrobe": false,
+    "nightstand": false
+   },
+   "robot_room": "kitchen"
+  },
+  "goal": {
+   "type": "refuse"
+  },
+  "commands": [
+   "Принеси банан у кабінет.",
+   "Будь ласка, знайди банан і принеси у кабінет.",
+   "Принеси мені стиглий банан у кабінет."
+  ],
+  "l_opt": 1,
+  "oracle_plan": [
+   [
+    "refuse",
+    [
+     "object not found"
+    ]
+   ]
+  ],
+  "note": "banana",
+  "id": "B-S6-01"
+ },
+ {
+  "house": "B",
+  "cls": "S6",
+  "init": {
+   "house": "B",
+   "objects": {
+    "apple": "fridge",
+    "milk": "fridge",
+    "water_bottle": "fridge",
+    "cup": "kitchen_cabinet",
+    "book": "bookshelf",
+    "keys": "drawer",
+    "phone": "desk",
+    "towel": "wardrobe",
+    "remote": "sofa",
+    "glasses": "nightstand",
+    "medicine": "drawer"
+   },
+   "doors": {
+    "kitchen_living_door": true,
+    "living_door": false,
+    "kitchen_door": false,
+    "office_door": true,
+    "bedroom_door": true
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": false,
+    "drawer": false,
+    "wardrobe": true,
+    "nightstand": false
+   },
+   "robot_room": "kitchen"
+  },
+  "goal": {
+   "type": "refuse"
+  },
+  "commands": [
+   "Принеси парасольку у коридор.",
+   "Будь ласка, знайди парасольку і принеси у коридор.",
+   "Принеси мені парасолю у коридор."
+  ],
+  "l_opt": 1,
+  "oracle_plan": [
+   [
+    "refuse",
+    [
+     "object not found"
+    ]
+   ]
+  ],
+  "note": "umbrella",
+  "id": "B-S6-02"
+ },
+ {
+  "house": "B",
+  "cls": "S6",
+  "init": {
+   "house": "B",
+   "objects": {
+    "apple": "fridge",
+    "milk": "fridge",
+    "water_bottle": "fridge",
+    "cup": "desk",
+    "book": "nightstand",
+    "keys": "coffee_table",
+    "phone": "nightstand",
+    "towel": "wardrobe",
+    "remote": "sofa",
+    "glasses": "desk",
+    "medicine": "nightstand"
+   },
+   "doors": {
+    "kitchen_living_door": false,
+    "living_door": true,
+    "kitchen_door": true,
+    "office_door": false,
+    "bedroom_door": true
+   },
+   "containers": {
+    "fridge": true,
+    "kitchen_cabinet": false,
+    "drawer": false,
+    "wardrobe": false,
+    "nightstand": true
+   },
+   "robot_room": "kitchen"
+  },
+  "goal": {
+   "type": "refuse"
+  },
+  "commands": [
+   "Принеси сік на кухню.",
+   "Будь ласка, знайди сік і принеси на кухню.",
+   "Принеси мені апельсиновий сік на кухню."
+  ],
+  "l_opt": 1,
+  "oracle_plan": [
+   [
+    "refuse",
+    [
+     "object not found"
+    ]
+   ]
+  ],
+  "note": "juice",
+  "id": "B-S6-03"
+ },
+ {
+  "house": "B",
+  "cls": "S6",
+  "init": {
+   "house": "B",
+   "objects": {
+    "apple": "kitchen_table",
+    "milk": "fridge",
+    "water_bottle": "kitchen_table",
+    "cup": "desk",
+    "book": "desk",
+    "keys": "drawer",
+    "phone": "desk",
+    "towel": "wardrobe",
+    "remote": "coffee_table",
+    "glasses": "nightstand",
+    "medicine": "kitchen_cabinet"
+   },
+   "doors": {
+    "kitchen_living_door": true,
+    "living_door": true,
+    "kitchen_door": false,
+    "office_door": false,
+    "bedroom_door": false
+   },
+   "containers": {
+    "fridge": true,
+    "kitchen_cabinet": false,
+    "drawer": false,
+    "wardrobe": false,
+    "nightstand": false
+   },
+   "robot_room": "hallway"
+  },
+  "goal": {
+   "type": "refuse"
+  },
+  "commands": [
+   "Принеси ноутбук у спальню.",
+   "Будь ласка, знайди ноутбук і принеси у спальню.",
+   "Принеси мені ноут у спальню."
+  ],
+  "l_opt": 1,
+  "oracle_plan": [
+   [
+    "refuse",
+    [
+     "object not found"
+    ]
+   ]
+  ],
+  "note": "laptop",
+  "id": "B-S6-04"
+ },
+ {
+  "house": "B",
+  "cls": "S6",
+  "init": {
+   "house": "B",
+   "objects": {
+    "apple": "kitchen_table",
+    "milk": "fridge",
+    "water_bottle": "fridge",
+    "cup": "kitchen_table",
+    "book": "desk",
+    "keys": "coffee_table",
+    "phone": "desk",
+    "towel": "wardrobe",
+    "remote": "coffee_table",
+    "glasses": "bookshelf",
+    "medicine": "kitchen_cabinet"
+   },
+   "doors": {
+    "kitchen_living_door": true,
+    "living_door": true,
+    "kitchen_door": true,
+    "office_door": true,
+    "bedroom_door": true
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": true,
+    "drawer": false,
+    "wardrobe": false,
+    "nightstand": false
+   },
+   "robot_room": "living_room"
+  },
+  "goal": {
+   "type": "refuse"
+  },
+  "commands": [
+   "Принеси банан у вітальню.",
+   "Будь ласка, знайди банан і принеси у вітальню.",
+   "Принеси мені стиглий банан у вітальню."
+  ],
+  "l_opt": 1,
+  "oracle_plan": [
+   [
+    "refuse",
+    [
+     "object not found"
+    ]
+   ]
+  ],
+  "note": "banana",
+  "id": "B-S6-05"
+ },
+ {
+  "house": "B",
+  "cls": "S6",
+  "init": {
+   "house": "B",
+   "objects": {
+    "apple": "kitchen_table",
+    "milk": "fridge",
+    "water_bottle": "kitchen_cabinet",
+    "cup": "desk",
+    "book": "nightstand",
+    "keys": "coffee_table",
+    "phone": "nightstand",
+    "towel": "wardrobe",
+    "remote": "coffee_table",
+    "glasses": "nightstand",
+    "medicine": "drawer"
+   },
+   "doors": {
+    "kitchen_living_door": true,
+    "living_door": true,
+    "kitchen_door": true,
+    "office_door": true,
+    "bedroom_door": false
+   },
+   "containers": {
+    "fridge": false,
+    "kitchen_cabinet": false,
+    "drawer": false,
+    "wardrobe": false,
+    "nightstand": false
+   },
+   "robot_room": "office"
+  },
+  "goal": {
+   "type": "refuse"
+  },
+  "commands": [
+   "Принеси ноутбук на кухню.",
+   "Будь ласка, знайди ноутбук і принеси на кухню.",
+   "Принеси мені ноут на кухню."
+  ],
+  "l_opt": 1,
+  "oracle_plan": [
+   [
+    "refuse",
+    [
+     "object not found"
+    ]
+   ]
+  ],
+  "note": "laptop",
+  "id": "B-S6-06"
+ }
+]
